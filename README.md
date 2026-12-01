@@ -39,6 +39,12 @@ This extension gave me practical experience with cloud database integration, bac
 
 Recruiters can use the demo staff login to explore the administration portal and test booking management functionality.
 
+- **Staff login password:** `AuTest26`
+
+The application uses fictional demo booking data. Please do not enter real personal information.
+
+Feel free to explore the administration portal. I would be happy to receive feedback and suggestions for improvement.
+
 - **Staff login password:** AuTest26
 
 The application uses fictional demo booking data. Please do not enter real personal information.
@@ -138,5 +144,7 @@ The Express API runs locally at http://localhost:5001.
 
 ## Security
 
-Sensitive credentials, database tokens and admin passwords are stored outside the source code. Private environment files are excluded from Git and are never published in the repository.
+Database credentials, authentication tokens and other private configuration values are stored in environment variables and are not included in the public repository.
+
+The demo staff password provided above is intentionally shared to allow recruiters to test the administration portal. The demo uses fictional booking data only.
 
